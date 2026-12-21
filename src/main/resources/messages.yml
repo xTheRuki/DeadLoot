@@ -1,0 +1,28 @@
+# ==============================================================================
+#                          DeadLoot Messages
+#              All messages support MiniMessage formatting!
+#       https://docs.advntr.dev/minimessage/format.html
+# ==============================================================================
+
+prefix: "<gradient:#ff6b6b:#feca57><bold>DeadLoot</bold></gradient> <dark_gray>»</dark_gray> "
+
+chest-created: "<gray>Your loot was stored in a chest at <white>{x}, {y}, {z}</white> <dark_gray>({world})</dark_gray>."
+chest-protected: "<red>This loot chest belongs to <white>{owner}</white>. Unlocks in <yellow>{time}</yellow>."
+chest-emptied: "<green>Loot chest cleared and removed."
+chest-expired: "<gray>A loot chest belonging to <white>{owner}</white> has expired."
+chest-broken-owner: "<yellow>You broke your loot chest and collected your items."
+chest-cannot-break: "<red>You cannot break this loot chest."
+chest-not-found: "<red>No active loot chest found with ID <white>{id}</white>."
+
+command-reload: "<green>Configuration and messages reloaded successfully."
+command-no-permission: "<red>You don't have permission to do that."
+command-usage: "<gray>Usage: <white>/deadloot <reload|list|info|tp|remove></white>"
+command-list-header: "<gradient:#ff6b6b:#feca57><bold>Active Loot Chests ({count})</bold></gradient>"
+command-list-empty: "<gray>There are currently no active loot chests."
+command-list-entry: "<dark_gray>•</dark_gray> <white>#{id}</white> <gray>{owner}</gray> <dark_gray>@</dark_gray> <aqua>{world} {x}, {y}, {z}</aqua> <dark_gray>({items} items)</dark_gray>"
+command-tp-success: "<green>Teleported to loot chest <white>#{id}</white>."
+command-remove-success: "<green>Removed loot chest <white>#{id}</white>."
+command-player-only: "<red>This command can only be executed by a player."
+
+status-locked: "<red>🔒 {time}</red>"
+status-unlocked: "<green>🔓 Open</green>"

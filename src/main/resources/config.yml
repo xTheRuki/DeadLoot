@@ -1,0 +1,79 @@
+# ==============================================================================
+#                          DeadLoot Configuration
+#           Modern Death Loot Chest Plugin for Paper 1.21+
+# ==============================================================================
+
+chest:
+  # Should a double chest be created if the player drops more than 27 items?
+  allow-double-chest: true
+
+  # Automatically remove the chest once all items are taken out.
+  remove-when-empty: true
+
+  # Automatically expire and remove loot chests after X seconds (0 = never expire).
+  expire-seconds: 600
+
+  # If true, remaining items are dropped on the ground when a chest expires.
+  # If false, remaining items are deleted.
+  drop-items-on-expire: true
+
+  # If true, prevent explosions, pistons, hoppers, and unauthorized breaking.
+  protect-from-grief: true
+
+  # Worlds where DeadLoot is disabled.
+  disabled-worlds: []
+
+protection:
+  # Seconds during which only the owner (or deadloot.bypass) can open the chest.
+  # Set to 0 to let anyone loot it immediately.
+  owner-only-seconds: 60
+
+  # Allow the chest owner to break their own chest immediately (drops remaining items).
+  owner-can-break: true
+
+hologram:
+  # Enable native TextDisplay hologram floating above each loot chest (no extra plugins needed!).
+  enabled: true
+
+  # Vertical offset above the chest block.
+  y-offset: 1.45
+
+  # Lines shown above the chest (supports MiniMessage formatting).
+  # Placeholders: {owner}, {items}, {protection}, {expire}
+  lines:
+    - "<gradient:#ff6b6b:#feca57><bold>☠ {owner}'s Loot</bold></gradient>"
+    - "<gray>Items: <white>{items}</white> <dark_gray>|</dark_gray> {status}"
+    - "<gray>Expires in: <aqua>{expire}</aqua>"
+
+effects:
+  # Sound played when a loot chest spawns on death.
+  spawn-sound:
+    enabled: true
+    sound: ENTITY_ENDER_CHEST_CLOSE
+    volume: 0.9
+    pitch: 0.8
+
+  # Sound played when someone opens a loot chest.
+  open-sound:
+    enabled: true
+    sound: BLOCK_CHEST_OPEN
+    volume: 0.8
+    pitch: 1.0
+
+  # Sound played when a loot chest is emptied or removed.
+  remove-sound:
+    enabled: true
+    sound: ENTITY_ITEM_PICKUP
+    volume: 0.7
+    pitch: 1.2
+
+  # Ambient particles spawning around active loot chests.
+  particles:
+    enabled: true
+    type: SOUL_FIRE_FLAME
+    count: 2
+    interval-ticks: 20
+
+# Experience orbs: keep or drop them normally.
+experience:
+  drop-normally: true
