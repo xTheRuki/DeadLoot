@@ -1,0 +1,42 @@
+name: DeadLoot
+version: '${version}'
+main: com.theruki.deadloot.DeadLootPlugin
+api-version: '1.21'
+author: xTheRuki
+description: Modern death loot chest plugin with native holograms, protection timers, effects, and automatic cleanup.
+website: https://github.com/xTheRuki/DeadLoot
+
+commands:
+  deadloot:
+    description: Main command for DeadLoot administration and utilities.
+    aliases: [dl, loot]
+    usage: /<command> <reload|list|info|tp|remove>
+
+permissions:
+  deadloot.use:
+    description: Allows creating a death loot chest upon death.
+    default: true
+  deadloot.admin:
+    description: Full administrative access to DeadLoot commands and bypasses.
+    default: op
+    children:
+      deadloot.bypass: true
+      deadloot.reload: true
+      deadloot.list: true
+      deadloot.tp: true
+      deadloot.remove: true
+  deadloot.bypass:
+    description: Allows opening or breaking protected loot chests.
+    default: op
+  deadloot.reload:
+    description: Allows reloading the plugin configuration.
+    default: op
+  deadloot.list:
+    description: Allows listing active loot chests.
+    default: op
+  deadloot.tp:
+    description: Allows teleporting to active loot chests.
+    default: op
+  deadloot.remove:
+    description: Allows removing active loot chests.
+    default: op
